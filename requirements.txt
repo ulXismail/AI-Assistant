@@ -1,0 +1,12 @@
+langgraph 
+langgraph-checkpoint-sqlite
+langchain_community 
+langchain-openai
+langchain-google-genai 
+langchain-groq 
+notion-client
+google-auth
+google-auth-oauthlib
+google-auth-httplib2
+google-api-python-client
+python-dotenv
